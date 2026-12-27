@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="512" android:viewportHeight="512">
+    <!-- warm beams -->
+    <path android:pathData="M256,196 L18,118 L18,250 Z" android:fillColor="#FFC457" android:fillAlpha="0.26" />
+    <path android:pathData="M256,196 L494,118 L494,250 Z" android:fillColor="#FFC457" android:fillAlpha="0.26" />
+    <!-- light rings -->
+    <path android:pathData="M256,196 m-78,0 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0" android:strokeColor="#FFC457" android:strokeAlpha="0.5" android:strokeWidth="6" />
+    <path android:pathData="M256,196 m-112,0 a112,112 0 1,0 224,0 a112,112 0 1,0 -224,0" android:strokeColor="#FFC457" android:strokeAlpha="0.32" android:strokeWidth="5" />
+    <path android:pathData="M256,196 m-146,0 a146,146 0 1,0 292,0 a146,146 0 1,0 -292,0" android:strokeColor="#FFC457" android:strokeAlpha="0.2" android:strokeWidth="4" />
+    <!-- tower -->
+    <path android:pathData="M222,232 L290,232 L304,430 L208,430 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M198,418 h116 v20 h-116 Z" android:fillColor="#FFFFFF" />
+    <!-- teal bands -->
+    <path android:pathData="M232,286 L280,286 L283,312 L229,312 Z" android:fillColor="#0E5D4A" />
+    <path android:pathData="M223,360 L289,360 L292,388 L220,388 Z" android:fillColor="#0E5D4A" />
+    <!-- lamp room + gallery -->
+    <path android:pathData="M224,188 h64 v38 h-64 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M218,188 L294,188 L286,176 L226,176 Z" android:fillColor="#FFFFFF" />
+    <!-- roof -->
+    <path android:pathData="M230,176 L282,176 L256,150 Z" android:fillColor="#0E5D4A" />
+    <!-- light -->
+    <path android:pathData="M256,196 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" android:fillColor="#FFC457" android:fillAlpha="0.28" />
+    <path android:pathData="M256,196 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0" android:fillColor="#FFC457" />
+</vector>

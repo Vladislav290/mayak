@@ -1,9 +1,9 @@
 # Маяк
 
 <p align="center">
-<img src="1-home-light.png" width="31%" alt="">
-<img src="6-near-radio.png" width="31%" alt="">
-<img src="10-settings-amoled.png" width="31%" alt="">
+<img src="docs/1-home-light.png" width="31%" alt="">
+<img src="docs/6-near-radio.png" width="31%" alt="">
+<img src="docs/10-settings-amoled.png" width="31%" alt="">
 </p>
 
 Поиск своих телефонов без аккаунта и без чужого облака.
